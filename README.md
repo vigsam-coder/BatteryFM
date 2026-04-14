@@ -119,7 +119,6 @@ A dedicated decoder is attached and trained with the encoder frozen. Forecasting
 
 2. Configure the model, pre-training, and fine-tuning settings in:
    ```bash
-   ./configs/config.yaml
    ./configs/pretrain_config.yaml
    ./configs/finetune_config.yaml
    ```
